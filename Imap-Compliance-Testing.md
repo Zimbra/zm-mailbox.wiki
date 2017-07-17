@@ -46,7 +46,7 @@ If you are running this on Ubuntu the following pre-requisites must be installed
 
 Enter the appropriate dovecot directory.
 
-    cd dovecot-*
+    cd dovecot-20170714  # Note: The directory name will change based on the date downloaded. 
     ./configure
     make         # Can add -j n - where n is the processor count to speed compilation
     cd ..
@@ -56,8 +56,8 @@ Enter the appropriate dovecot directory.
 Once Dovecot has finished compiling you will need to compile `imaptest` specifying
 the dovecot source directory as the `with-dovecot` argument.
 
-    cd imaptest-*
-    ./configure --with-dovecot=../dovecot-*
+    cd imaptest-20170714  # Note: The directory name will change based on the date downloaded. 
+    ./configure --with-dovecot=../dovecot-20170714
     make
 
 When compilation is finished the resulting binary will be found in:
@@ -85,12 +85,12 @@ Update configuration:
 
 ## IMAP Server Compliance Testing
 
-The IMAP compliance test suite is located inside the `imaptest-*/src/tests` subdirectory.
+The IMAP compliance test suite is located inside the `imaptest-<date>/src/tests` subdirectory.
 Additional tests can be created if desired by adding additional files to this subdirectory or in another subdirectory.
 
 The actual invocation of the compliance test is as follows:
 
-    cd imaptest-*
+    cd imaptest-<date>
     ./src/imaptest host=imap-server port=143 user=user1@imap-server.dev pass=test123 mbox=~/compliance/dovecot-crlf test=src/tests &> ~/compliance/compliance.txt
 
 The previous command will place the output of the compliance test run in your home directory named `compliance.txt`.
