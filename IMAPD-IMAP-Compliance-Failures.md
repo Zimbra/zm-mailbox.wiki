@@ -2,7 +2,7 @@
 
 All failures were found using the Dovecot IMAPTest program.
 
-## Copy Scenario 1
+## Copy Scenario 1 | Test copy command 16/24 (line 28)
 
 Scenario requires two connections to duplicate.
 
