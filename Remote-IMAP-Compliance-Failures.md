@@ -1,4 +1,4 @@
-# IMAPD IMAP Compliance Failures
+# Remote IMAP Compliance Failures
 
 All failures were found using the Dovecot IMAPTest program.
 
