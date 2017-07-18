@@ -1,4 +1,4 @@
-# IMAP Compliance Testing
+# Local IMAP Compliance Testing
 
 This page details how to run the Dovecot IMAP Compliance testing utility against the Zimbra IMAP server.
 Current compliance results are located at the bottom of this page.
