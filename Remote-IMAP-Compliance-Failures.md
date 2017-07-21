@@ -302,3 +302,42 @@ Note: Connection needs to connect to the IMAPD service.
     * 1 FETCH (FLAGS (\Seen \Recent))
     * 3 FETCH (FLAGS (\Seen \Recent))
     . OK STORE completed
+
+
+## Subscribe Scenario 1
+
+From: src/tests/subscribe (line 39)
+
+Scenario requires two connections to duplicate.
+Note: Connection needs to connect to the IMAPD service.
+
+Please start with a fresh account each time such that no subscriptions remain
+that would interfere with the results.
+
+### IMAP Session Transcripts
+
+#### Connection 1 (IMAPD):
+
+    * OK zcs-dev-one.dev Zimbra IMAP4rev1 server ready
+    . LOGIN user1 test123
+    . OK [CAPABILITY IMAP4rev1 ACL BINARY CATENATE CHILDREN CONDSTORE ENABLE ESEARCH ESORT I18NLEVEL=1 ID IDLE LIST-EXTENDED LIST-STATUS LITERAL+ LOGIN-REFERRALS MULTIAPPEND NAMESPACE QRESYNC QUOTA RIGHTS=ektx SASL-IR SEARCHRES SORT THREAD=ORDEREDSUBJECT UIDPLUS UNSELECT WITHIN XLIST] LOGIN completed
+    . create subscribe-test/
+    . OK CREATE Completed
+    . subscribe subscribe-test
+    . OK SUBSCRIBE Completed
+
+#### Connection 2 (IMAPD)
+
+##### Expected response
+
+    . lsub "" imaptest/%
+    * LSUB () "/" "imaptest/test"
+    . LSUB Completed
+
+##### Current response
+
+    . lsub "" imaptest/%
+    . LSUB Completed
+    . lsub "" imaptest/%
+    * LSUB () "/" "imaptest/test"
+    . LSUB Completed
