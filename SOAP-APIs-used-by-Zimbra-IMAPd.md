@@ -1,0 +1,28 @@
+The following SOAP APIs are used by Zimbra IMAPd to communicate with Zimbra Mailboxd. The list is grouped by namespace.
+* zimbra
+  * BatchRequest
+* zimbraMail
+  * AddMsgRequest
+  * BeginTrackingIMAPRequest
+  * CreateFolderRequest
+  * FolderActionRequest
+  * GetContactsRequest
+  * GetFolderRequest
+  * GetIMAPRecentRequest
+  * GetModifiedItemsIDsRequest
+  * GetMsgRequest
+  * GetTagRequest
+  * IMAPCopyRequest
+  * ItemActionRequest
+  * ListIMAPSubscriptionsRequest
+  * MsgActionRequest
+  * NoOpRequest
+  * OpenIMAPFolderRequest
+  * RecordIMAPSessionRequest
+  * ResetRecentMessageCountRequest
+  * SaveIMAPSubscriptionsRequest
+* zimbraAccount 
+  * AuthRequest
+  * EndSessionRequest
+  * GetInfoRequest
+  * GetShareInfoRequest
