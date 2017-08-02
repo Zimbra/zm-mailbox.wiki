@@ -102,9 +102,3 @@ The end of the file should look something like the following:
     extensions: 0/60 individual commands failed
 
 *Note:* The number of failed / passing tests will differ depending on the compliance of the target server.
-
-## Current Compliance Results for Zimbra 8.7.11 GA
-
-    35 test groups: 13 failed, 10 skipped due to missing capabilities
-    base protocol: 43/340 individual commands failed
-    extensions: 15/60 individual commands failed
