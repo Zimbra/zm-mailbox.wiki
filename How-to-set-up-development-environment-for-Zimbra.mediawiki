@@ -1,4 +1,4 @@
-These instructions have been tested on Ubuntu 14, 16, CentOS 6 and 7. So far, these work for FOSS deployments.
+<h1>Deploying and testing Java code changes</h1>
 <ol>
 <li> Install latest version of ZCS - at the moment this would be 8.8.1 release</li>
 <li> Create <code>/home/zimbra</code> and make <code>zimbra</code> user the owner</li>
@@ -42,5 +42,4 @@ Host    stash.corp.synacor.com
 </pre>
 </li>
 </ul>
-</li>
 </ol>
