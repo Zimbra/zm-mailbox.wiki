@@ -37,6 +37,7 @@ Host    stash.corp.synacor.com
 </li>
 <li>Build:
 <pre>
+        cd zm-mailbox
         ant clean publish-local-all
 </pre>
 </li>
