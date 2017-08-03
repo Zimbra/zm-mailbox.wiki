@@ -1,8 +1,4 @@
 These instructions have been tested on Ubuntu 14, 16, CentOS 6 and 7. So far, these work for FOSS deployments.
-
-Clone this repository:
-        git clone https://github.com/Zimbra/zimbra-package-stub.git
-
 <ol>
 <li> Install latest version of ZCS - at the moment this would be 8.8.1 release</li>
 <li> Create <code>/home/zimbra</code> and make <code>zimbra</code> user the owner</li>
@@ -26,11 +22,17 @@ Host    stash.corp.synacor.com
         <code>chmod -R o+w /opt/zimbra/lib/ /opt/zimbra/jetty/</code><br/>
     (<b>Note:</b> if you run <code>zmfixperms</code>, these permission changes will get overwritten)
 </li>
-<li> <code>mkdir /home/zimbra/.zcs-deps/</code></li>
-<li> <code>mkdir /home/zimbra/git</code>
+        mkdir /home/zimbra/.zcs-deps/
+        mkdir /home/zimbra/git
+        mkdir -p /home/zimbra/.ivy2/cache
 <ul>
-<li>clone any repos you need into /home/zimbra/git</li>
-<li>set your user.name and user.email options for git repositories</li>
+<li>Clone this repository:
+        cd /home/zimbra/git
+        git clone https://github.com/Zimbra/zimbra-package-stub.git
+</li>
+<li>Build:
+        ant clean publish-local-all
+</li>
 </ul>
 </li>
 </ol>
