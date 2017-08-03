@@ -35,10 +35,19 @@ Host    stash.corp.synacor.com
         git clone https://github.com/Zimbra/zimbra-package-stub.git
 </pre>
 </li>
-<li>Build:
+<li>Build and run unit tests (this may take 3-5 minutes):
 <pre>
         cd zm-mailbox
-        ant clean publish-local-all
+        ant test-all
+</pre>
+</li>
+<li>Build without running unit tests (this will just create jar files for zm-common, zm-store, zm-native, zm-soap and zm-client libraries much faster):
+<pre>
+        ant all
+</pre>
+<li>Build and publish jar files to local Ivy repository (this will build jar files and make changes in zm-common, zm-store, zm-native, zm-soap and zm-client libraries visible to other repositories):
+<pre>
+        ant publish-local-all
 </pre>
 </li>
 </ul>
