@@ -27,3 +27,7 @@ The following SOAP APIs are used by Zimbra IMAPd to communicate with Zimbra Mail
   * EndSessionRequest
   * GetInfoRequest
   * GetShareInfoRequest
+* zimbraAdmin
+  * AdminCreateWaitSetRequest
+  * AdminWaitSetRequest
+  * AdminDestroyWaitSetRequest
