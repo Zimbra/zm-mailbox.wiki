@@ -1,0 +1,34 @@
+These instructions have been tested on Ubuntu 14, 16, CentOS 6 and 7. So far, these work for FOSS deployments.
+
+Clone this repository:
+        git clone https://github.com/Zimbra/zimbra-package-stub.git
+
+<ol>
+<li> Install latest version of ZCS - at the moment this would be 8.8.1 release</li>
+<li> Create <code>/home/zimbra</code> and make <code>zimbra</code> user the owner</li>
+<li> Install <code>git</code>, <code>ant</code>, <code>ant-contrib</code></li>
+<li>Configure <code>/opt/zimbra/.ssh/config</code> to use your ssh key for git host. E.g.:
+<pre>
+Host    stash.corp.synacor.com
+    Hostname stash.corp.synacor.com
+    IdentityFile    /home/zimbra/.ssh/id_rsa
+</pre>
+</li>
+<li> Edit <code>/opt/zimbra/.bash_profile</code>
+<ul>
+<li>comment out <code>export LANG=C</code> and <code>export LC_ALL=C</code> </li>
+<li>add <code>export LANG=en_US.UTF-8</code></li>
+<li>add <code>export ANT_OPTS="-Ddev.home=/home/zimbra -Dzimbra.buildinfo.version=8.7.6_GA"</code></li>
+</ul>
+</li>
+<li> Change permissions on files and folders that you will be updating. E.g.:<br/>
+        <code>chmod -R o+w /opt/zimbra/lib/ /opt/zimbra/jetty/</code><br/>
+    (<b>Note:</b> if you run <code>zmfixperms</code>, these permission changes will get overwritten)
+</li>
+<li> <code>mkdir /home/zimbra/git</code>
+<ul>
+<li>clone any repos you need</li>
+<li>set your user.name and user.email options for git repositories</li>
+</ul>
+</li>
+</ol>
