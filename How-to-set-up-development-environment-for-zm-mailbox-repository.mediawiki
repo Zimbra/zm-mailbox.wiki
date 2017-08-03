@@ -19,7 +19,7 @@ Host    stash.corp.synacor.com
 <li>load environment changes <code>source /opt/zimbra/.bash_profile</code></li>
 </ul>
 </li>
-<li> Change permissions on files and folders that you will be updating. E.g.:<br/>
+<li> Change permissions on files and folders that you will be updating. E.g. as root:<br/>
         <code>chmod -R o+w /opt/zimbra/lib/ /opt/zimbra/jetty/</code><br/>
     (<b>Note:</b> if you run <code>zmfixperms</code>, these permission changes will get overwritten)
 </li>
@@ -30,7 +30,7 @@ Host    stash.corp.synacor.com
 </pre>
 </li>
 </ol>
-<h2>Getting and building Java code</h2>
+<h2>Building and deploying Java code</h2>
 <ul>
 <li>Clone zm-mailbox repository:
 <pre>
@@ -53,5 +53,17 @@ Host    stash.corp.synacor.com
 <pre>
         ant publish-local-all
 </pre>
+</li>
+<li>Deploy changes in zm-common, zm-store, zm-native, zm-soap and zm-client libraries:
+<pre>
+        ant -f store/build.xml deploy-foss
+</pre>
+</li>
+<li>
+You can also deploy changes in just one of the libraries by running <code>deploy</code> ANT target from the library's build.xml. E.g. to deploy only zm-common:
+<pre>
+        ant -f common/build.xml deploy
+</pre>
+<b>Note:</b> <code>deploy</code> and <code>deploy-all</code> targets restart mailboxd
 </li>
 </ul>
