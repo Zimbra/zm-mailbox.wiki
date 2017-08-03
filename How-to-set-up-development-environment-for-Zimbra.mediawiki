@@ -22,16 +22,23 @@ Host    stash.corp.synacor.com
         <code>chmod -R o+w /opt/zimbra/lib/ /opt/zimbra/jetty/</code><br/>
     (<b>Note:</b> if you run <code>zmfixperms</code>, these permission changes will get overwritten)
 </li>
+<li><pre>
         mkdir /home/zimbra/.zcs-deps/
         mkdir /home/zimbra/git
         mkdir -p /home/zimbra/.ivy2/cache
+</pre>
+</li>
 <ul>
-<li>Clone this repository:
+<li>Clone zm-mailbox repository:
+<pre>
         cd /home/zimbra/git
         git clone https://github.com/Zimbra/zimbra-package-stub.git
+</pre>
 </li>
 <li>Build:
+<pre>
         ant clean publish-local-all
+</pre>
 </li>
 </ul>
 </li>
