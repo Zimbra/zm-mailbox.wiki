@@ -19,15 +19,17 @@ Host    stash.corp.synacor.com
 <li>comment out <code>export LANG=C</code> and <code>export LC_ALL=C</code> </li>
 <li>add <code>export LANG=en_US.UTF-8</code></li>
 <li>add <code>export ANT_OPTS="-Ddev.home=/home/zimbra -Dzimbra.buildinfo.version=8.7.6_GA"</code></li>
+<li>load environment changes <code>source /opt/zimbra/.bash_profile</code></li>
 </ul>
 </li>
 <li> Change permissions on files and folders that you will be updating. E.g.:<br/>
         <code>chmod -R o+w /opt/zimbra/lib/ /opt/zimbra/jetty/</code><br/>
     (<b>Note:</b> if you run <code>zmfixperms</code>, these permission changes will get overwritten)
 </li>
+<li> <code>mkdir /home/zimbra/.zcs-deps/</code></li>
 <li> <code>mkdir /home/zimbra/git</code>
 <ul>
-<li>clone any repos you need</li>
+<li>clone any repos you need into /home/zimbra/git</li>
 <li>set your user.name and user.email options for git repositories</li>
 </ul>
 </li>
