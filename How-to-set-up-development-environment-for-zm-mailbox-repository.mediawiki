@@ -1,4 +1,5 @@
 <h1>Deploying and testing Java code changes</h1>
+<h2>Initial set up</h2>
 <ol>
 <li> Install latest version of ZCS - at the moment this would be 8.8.1 release</li>
 <li> Create <code>/home/zimbra</code> and make <code>zimbra</code> user the owner</li>
@@ -22,15 +23,18 @@ Host    stash.corp.synacor.com
         <code>chmod -R o+w /opt/zimbra/lib/ /opt/zimbra/jetty/</code><br/>
     (<b>Note:</b> if you run <code>zmfixperms</code>, these permission changes will get overwritten)
 </li>
-<li><pre>
+<li> Create folders for dependencies
+<pre>
         mkdir /home/zimbra/.zcs-deps/
-        mkdir /home/zimbra/git
         mkdir -p /home/zimbra/.ivy2/cache
 </pre>
 </li>
+</ol>
+<h2>Getting and building Java code</h2>
 <ul>
 <li>Clone zm-mailbox repository:
 <pre>
+        mkdir /home/zimbra/git        
         cd /home/zimbra/git
         git clone https://github.com/Zimbra/zimbra-package-stub.git
 </pre>
@@ -41,7 +45,7 @@ Host    stash.corp.synacor.com
         ant test-all
 </pre>
 </li>
-<li>Build without running unit tests (this will just create jar files for zm-common, zm-store, zm-native, zm-soap and zm-client libraries much faster):
+<li>Build without running unit tests (this will just create jar files for zm-common, zm-store, zm-native, zm-soap and zm-client libraries):
 <pre>
         ant all
 </pre>
@@ -51,4 +55,3 @@ Host    stash.corp.synacor.com
 </pre>
 </li>
 </ul>
-</ol>
