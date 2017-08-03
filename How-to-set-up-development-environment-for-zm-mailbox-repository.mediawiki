@@ -4,13 +4,6 @@
 <li> Install latest version of ZCS - at the moment this would be 8.8.1 release</li>
 <li> Create <code>/home/zimbra</code> and make <code>zimbra</code> user the owner</li>
 <li> Install <code>git</code>, <code>ant</code>, <code>ant-contrib</code></li>
-<li>Configure <code>/opt/zimbra/.ssh/config</code> to use your ssh key for git host. E.g.:
-<pre>
-Host    stash.corp.synacor.com
-    Hostname stash.corp.synacor.com
-    IdentityFile    /home/zimbra/.ssh/id_rsa
-</pre>
-</li>
 <li> Edit <code>/opt/zimbra/.bash_profile</code>
 <ul>
 <li>comment out <code>export LANG=C</code> and <code>export LC_ALL=C</code> </li>
