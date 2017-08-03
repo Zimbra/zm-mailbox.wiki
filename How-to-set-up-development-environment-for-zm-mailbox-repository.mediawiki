@@ -90,7 +90,7 @@ zmmtactl restart
 </ul>
 == Running SOAP tests ==
 SOAP tests are not unit tests. These tests interact with Zimbra services such as LDAP, mailboxd, zmproxy, IMAPd, MariaDB, etc. These tests create and delete domains, accounts, inject data, send messages, update configuration, etc. Some tests require that email delivery works on your server. See [https://github.com/Zimbra/zm-mailbox/wiki/How-to-set-up-development-environment-for-zm-mailbox-repository#Getting_email_delivery_to_work_on_a_VM_without_a_DNS_server previous section] on how to get email delivery to work in a development environment.
-<b>Note:</b> Do not run these on a production server :)
+<b>Note:</b> Do not run SOAP tests on a production server :)
 <ol>
 <li>
 First, you need to copy <code>JUnit jar</code> to <code>/opt/zimbra/jetty/webapps/service/WEB-INF/lib</code> and restart the mailbox:
