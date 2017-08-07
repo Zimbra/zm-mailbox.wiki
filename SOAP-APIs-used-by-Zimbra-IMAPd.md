@@ -9,6 +9,7 @@ The following SOAP APIs are used by Zimbra IMAPd to communicate with Zimbra Mail
   * GetContactsRequest
   * GetFolderRequest
   * GetIMAPRecentRequest
+  * GetLastItemIdInMailboxRequest
   * GetModifiedItemsIDsRequest
   * GetMsgRequest
   * GetTagRequest
