@@ -36,6 +36,13 @@ Create `eclipse-ivysettings.xml` inside `zm-zcs` to hold the Ivy settings.
 Clone the zm-mailbox repository:
 
     git clone git@github.com:Zimbra/zm-mailbox.git
+    git clone https://github.com/Zimbra/zm-mailbox.git
 
 Once cloned locally you can proceed to setup a IntelliJ IDEA project.
 
+## Creating a Project
+
+1. Open IntelliJ IDEA CE.
+1. Create a new empty project.
+
+![alt text](./images/CreateProject.png)
