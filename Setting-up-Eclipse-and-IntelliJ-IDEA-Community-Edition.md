@@ -14,24 +14,36 @@ Create `eclipse-ivysettings.xml` inside `zm-zcs` to hold the Ivy settings.
 
 *Note*: You will have to update the path to match your directory structure. Replace *\<username\>* with your username. If you are running on Mac OS X update the path prefix accordingly. The path **_MUST_** be absolute.
 
+    <?xml version="1.0" encoding="UTF-8"?>
     <ivysettings>
-     <settings defaultResolver="chain-resolver" />
-     <property name="archiva-internal"
-         value="http://zdev-vm007.eng.zimbra.com:8080/repository/internal" />
-     <resolvers>
-       <chain name="chain-resolver" returnFirst="true">
-         <filesystem name="local">
-           <!-- zm*** jar files that have not been published to internal Archiva repo or public maven repo live in ~/.zcs-deps/zimbra/ -->
-           <artifact pattern= "/home/<username>/.zcs-deps/[organisation]/[module]/[module]-[revision].[ext]" />
-           <!-- TODO: the next 2 patterns should be removed once all zm-*** repos produce versioned artifacts and publish them to local repo -->
-           <artifact pattern= "/home/<username>/.zcs-deps/[organisation]-[revision].[ext]" />
-           <artifact pattern= "/home/<username>/.zcs-deps/[organisation].[ext]" />
-         </filesystem>
-         <ibiblio name="zimbra-internal" m2compatible="true" usepoms="false" root="${archiva-internal}" />
-         <ibiblio name="maven" m2compatible="true" usepoms="false"/>
-       </chain>
-     </resolvers>
+    <settings defaultResolver="chain-resolver" />
+      <caches defaultCacheDir="/Users/<username>/.ivy2/cache"/>
+      <resolvers>
+        <chain name="chain-resolver" returnFirst="true">
+          <filesystem name="local">
+            <artifact pattern= "/Users/<username>/.zcs-deps/[organisation]/[module]/[module]-[revision].[ext]" />
+            <artifact pattern= "/Users/<username>/.zcs-deps/[organisation]-[revision].[ext]" />
+            <artifact pattern= "/Users/<username>/.zcs-deps/[organisation].[ext]" />
+          </filesystem>
+          <ibiblio name="maven" m2compatible="true" usepoms="false"/>
+          <url name="zimbra">
+            <artifact pattern="https://files.zimbra.com/repository/[module]/[artifact]-[revision].[ext]" />
+            <artifact pattern="https://files.zimbra.com/repository/[module]/[artifact].[ext]" />
+            <artifact pattern="https://files.zimbra.com/repository/[organisation]/[module]/[module]-[revision].[ext]" />
+          </url>
+        </chain>
+        <!-- 'build-tmp' resolver is not part of the chain and is used only for packaging war files -->
+        <!--
+        <filesystem name="build-tmp">
+          <artifact pattern="${build.tmp.dir}/[module]-[revision].[ext]" />
+        </filesystem>
+        <filesystem name="build-dist">
+          <artifact pattern="${dist.dir}/[module]-[revision].[ext]" />
+        </filesystem>
+        -->
+      </resolvers>
     </ivysettings>
+
 
 Clone the zm-mailbox repository:
 
