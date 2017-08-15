@@ -45,4 +45,92 @@ Once cloned locally you can proceed to setup a IntelliJ IDEA project.
 1. Open IntelliJ IDEA CE.
 1. Create a new empty project.
 
-![alt text](./images/CreateProject.png)
+    ![alt text](./images/FileNewProject.png)
+    ![alt text](./images/CreateProject.png)
+
+
+1. Select location of new project. Recommend using 'zm-mailbox' and placing in the root of the previous checkout.
+
+    ![alt text](./images/CreateProjectMailbox.png)
+
+1. Show the Project Structure:
+
+    ![alt text](./images/ProjectStructure.png)
+    ![alt text](./images/EmptyProject.png)
+
+1. Add `native` as a **new** module.
+
+    ![alt text](./images/AddModule.png)
+    ![alt text](./images/ModuleNext.png)
+
+    Push **Next**.
+
+    Select the *native* directory underneath the project root using the **Content root** selector.
+    This will change all of the names to *native*.
+
+    ![alt text](./images/NativeModule.png)
+
+    Click **Finish**.
+
+1. Add `common` as a **new** module.
+
+    ![alt text](./images/AddModule.png)
+    ![alt text](./images/ModuleNext.png)
+
+    Push **Next**.
+
+    Select the *common* directory underneath the project root using the **Content root** selector.
+    This will change all of the names to *common*.
+
+    ![alt text](./images/CommonModule.png)
+
+    Click **Finish**.
+
+1. Add `soap` as a **new** module.
+
+    ![alt text](./images/AddModule.png)
+    ![alt text](./images/ModuleNext.png)
+
+    Push **Next**.
+
+    Select the *soap* directory underneath the project root using the **Content root** selector.
+    This will change all of the names to *soap*.
+
+    ![alt text](./images/SoapModule.png)
+
+    Click **Finish**.
+
+1. Add `client` as a **new** module.
+
+    ![alt text](./images/AddModule.png)
+    ![alt text](./images/ModuleNext.png)
+
+    Push **Next**.
+
+    Select the *client* directory underneath the project root using the **Content root** selector.
+    This will change all of the names to *client*.
+
+
+    ![alt text](./images/ClientModule.png)
+
+    Click **Finish**.
+
+1. Add `store` as a **new** module.
+
+    ![alt text](./images/AddModule.png)
+    ![alt text](./images/ModuleNext.png)
+
+    Push **Next**.
+
+    Select the *store* directory underneath the project root using the **Content root** selector.
+    This will change all of the names to *store*.
+
+    ![alt text](./images/StoreModule.png)
+
+    Click **Finish**.
+
+1. Project Structure
+
+    The Project structure should now look like the following:
+
+    ![alt text](./images/FinalStructure.png)
