@@ -3,7 +3,7 @@
     base protocol: 43/366 individual commands failed
     extensions: 15/60 individual commands failed
 See [IMAP Compliance Testing wiki](https://github.com/Zimbra/zm-mailbox/wiki/IMAP-Compliance-Testing) for details on how to set up and run IMAP compliance tests with Zimbra
-Following commands have failing tests with local IMAP:
+Following commands have failing compliance tests with local IMAP:
 * store
 * sort-subject
 * sort-size
@@ -22,7 +22,7 @@ Following commands have failing tests with local IMAP:
     base protocol: 57/310 individual commands failed
     extensions: 15/56 individual commands failed
 
-Following commands have failing tests with remote IMAP:
+Following commands have failing compliance tests with remote IMAP:
 * subscribe
 * store
 * sort-subject
