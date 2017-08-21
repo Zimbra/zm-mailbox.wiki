@@ -7,3 +7,24 @@ See [IMAP Compliance Testing wiki](https://github.com/Zimbra/zm-mailbox/wiki/IMA
     35 test groups: 18 failed, 10 skipped due to missing capabilities
     base protocol: 57/310 individual commands failed
     extensions: 15/56 individual commands failed
+
+Following commands have failing tests:
+* subscribe
+* store
+* sort-subject
+* sort-size
+* sort-date
+* sort-arrival
+* sort-addresses
+* search-header
+* search-flags
+* search-date
+* search-body
+* search-addresses
+* listext
+* list
+* fetch-envelope
+* expunge2
+* expunge
+* close
+* append
