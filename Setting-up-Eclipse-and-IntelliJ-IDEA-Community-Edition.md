@@ -1,16 +1,17 @@
 # Work In-Progress
 
-# IntelliJ IDEA Community 2017.2
+## Common Setup
 
-Zimbra Collaboration can be developed using many different IDEs or editors.
-This document details how to setup IntelliJ IDEA Community edition (2017.2 as of this writing) to be used
-to develop and debug a development Zimbra Collaboration.
+Choose a location on your filesystem to checkout the source:
+
+    mkdir -p ~/Projects/Zimbra
+    cd ~/Projects/Zimbra
 
 Clone the zm-zcs repository:
 
     git clone git@github.com:Zimbra/zm-zcs.git
 
-Create `eclipse-ivysettings.xml` inside `zm-zcs` to hold the Ivy settings.
+Create `eclipse-ivysettings.xml` inside the `zm-zcs` directory to hold the Ivy settings.
 
 *Note*: You will have to update the path to match your directory structure. Replace *\<username\>* with your username. If you are running on Mac OS X update the path prefix accordingly. The path **_MUST_** be absolute.
 
@@ -47,10 +48,20 @@ Create `eclipse-ivysettings.xml` inside `zm-zcs` to hold the Ivy settings.
 
 Clone the zm-mailbox repository:
 
-    git clone git@github.com:Zimbra/zm-mailbox.git
-    git clone https://github.com/Zimbra/zm-mailbox.git
+    git clone git@github.com:Zimbra/zm-mailbox.git      # If you have a GitHub Account
+    git clone https://github.com/Zimbra/zm-mailbox.git  # Anonymous clone
 
-Once cloned locally you can proceed to setup a IntelliJ IDEA project.
+Note: If you wish to contribute back to the project you will need to fork the repository and submit pull requests from your fork.
+
+Once cloned locally you can proceed to setup the editor of your choice following one of the following processes.
+
+# IntelliJ IDEA Community 2017.2
+
+Zimbra Collaboration can be developed using many different IDEs or editors.
+This document details how to setup IntelliJ IDEA Community edition (2017.2 as of this writing) to be used
+to develop and debug a development Zimbra Collaboration.
+
+ a IntelliJ IDEA project.
 
 ## Creating a Project
 
@@ -61,19 +72,23 @@ Once cloned locally you can proceed to setup a IntelliJ IDEA project.
     ![alt text](./images/CreateProject.png)
 
 
-1. Select location of new project. Recommend using 'zm-mailbox' and placing in the root of the previous checkout.
+1. Select location of new project. Recommend using '~/Projects/Zimbra'.
 
-    ![alt text](./images/CreateProjectMailbox.png)
+    ![alt text](./images/CreateProjectRoot.png)
 
-1. Show the Project Structure:
+1. 'Project Structure' will then appear:
 
-    ![alt text](./images/ProjectStructure.png)
     ![alt text](./images/EmptyProject.png)
+
+    If it doesn't appear open it using the File menu:
+    
+    ![alt text](./images/ProjectStructure.png)
+
 
 1. Add `native` as a **new** module.
 
     ![alt text](./images/AddModule.png)
-    ![alt text](./images/ModuleNext.png)
+    ![alt text](./images/NewModule.png)
 
     Push **Next**.
 
@@ -87,7 +102,7 @@ Once cloned locally you can proceed to setup a IntelliJ IDEA project.
 1. Add `common` as a **new** module.
 
     ![alt text](./images/AddModule.png)
-    ![alt text](./images/ModuleNext.png)
+    ![alt text](./images/NewModule.png)
 
     Push **Next**.
 
@@ -101,7 +116,7 @@ Once cloned locally you can proceed to setup a IntelliJ IDEA project.
 1. Add `soap` as a **new** module.
 
     ![alt text](./images/AddModule.png)
-    ![alt text](./images/ModuleNext.png)
+    ![alt text](./images/NewModule.png)
 
     Push **Next**.
 
@@ -115,7 +130,7 @@ Once cloned locally you can proceed to setup a IntelliJ IDEA project.
 1. Add `client` as a **new** module.
 
     ![alt text](./images/AddModule.png)
-    ![alt text](./images/ModuleNext.png)
+    ![alt text](./images/NewModule.png)
 
     Push **Next**.
 
@@ -130,7 +145,7 @@ Once cloned locally you can proceed to setup a IntelliJ IDEA project.
 1. Add `store` as a **new** module.
 
     ![alt text](./images/AddModule.png)
-    ![alt text](./images/ModuleNext.png)
+    ![alt text](./images/NewModule.png)
 
     Push **Next**.
 
