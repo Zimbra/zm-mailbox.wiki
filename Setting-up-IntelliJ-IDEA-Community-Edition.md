@@ -1,6 +1,8 @@
-# Work In-Progress
+# Overview
 
-## Common Setup
+This document details how to setup IntelliJ as your primary IDE for ZCS development.
+
+# Repository setup
 
 Choose a location on your filesystem to checkout the source:
 
@@ -11,9 +13,9 @@ Clone the zm-zcs repository:
 
     git clone git@github.com:Zimbra/zm-zcs.git
 
-Create `eclipse-ivysettings.xml` inside the `zm-zcs` directory to hold the Ivy settings.
+Create `eclipse-ivysettings.xml` inside the `zm-zcs` directory to hold the Ivy settings. This file is used by both Eclipse and Intelli-J in the Ivy Plugin to configure where it stores any dependencies downloaded or created during the build process.
 
-*Note*: You will have to update the path to match your directory structure. Replace *\<username\>* with your username. If you are running on Mac OS X update the path prefix accordingly. The path **_MUST_** be absolute.
+*Note*: You will have to update the path to match your directory structure. Replace *\<username\>* with your username. If you are not running on Mac OS X update the path prefix accordingly. The path **_MUST_** be absolute.
 
     <?xml version="1.0" encoding="UTF-8"?>
     <ivysettings>
@@ -60,8 +62,6 @@ Once cloned locally you can proceed to setup the editor of your choice following
 Zimbra Collaboration can be developed using many different IDEs or editors.
 This document details how to setup IntelliJ IDEA Community edition (2017.2 as of this writing) to be used
 to develop and debug a development Zimbra Collaboration.
-
- a IntelliJ IDEA project.
 
 ## Creating a Project
 
