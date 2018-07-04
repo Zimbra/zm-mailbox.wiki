@@ -161,3 +161,51 @@ to develop and debug a development Zimbra Collaboration.
     The Project structure should now look like the following:
 
     ![alt text](./images/FinalStructure.png)
+
+1. Ivy configuration
+
+    To configure IntelliJ-IDEA to use the ivy settings file you created above in
+    `~/Projects/Zimbra/zm-zcs/eclipse-ivysettings.xml`, click on the **IntelliJ IDEA** menu
+    and **Preferences**.  Expand **Other Settings** to find the **IvyIDEA** section.  Select
+    **Use your own** and use the file explorer to find the file.
+
+    ![Preferences Pane for IvyIDEA](./images/IvySettings.png)
+
+1. Configuring IntelliJ-IDEA to know where the roots of the *Java* and *Java test* sources are
+
+    Expand the hierarchies so that the following directories are shown:
+
+        client/src
+        common/src
+        native/src
+        soap/src
+        store/src
+
+    These will probably all be shown with a blue folder icon indicating that they are regarded as
+    "Sources Roots".  This is wrong for Zimbra.  For each of them ensure that they are regarded as
+    non-special folders by right clicking on each in turn, **Mark Directory as** then
+    **Unmark as Sources Root**
+
+    ![Unmark as sources root](./images/IntelliJUnmarkAsSourcesRoot.png)
+
+    After that, you should be able to expand further to show these directories
+
+        client/src/java
+        client/src/java-test
+        common/src/java
+        common/src/java-test
+        native/src/java
+        soap/src/java
+        soap/src/java-test
+        store/src/java
+        store/src/java-test
+
+    Ensure that each of the `java` directories in the above list are marked as a "Sources Root"
+    using the same right click sub-menu system used to unmark the `src` directories as "Sources Root"s.
+    Similarly, ensure that each of the `java-test` directories in the above list are marked as a
+    "Test Sources Root".
+
+    You may need to restart IntelliJ at this point.  On restart, you should get a message that it had detected
+    that you are using Ivy and asked if you wanted to add various ivy files.
+    Select the **Tools** menu/**IvyIDEA**/**Resolve for all modules**
+    You should now be able to select **Build** and **Build Project**
