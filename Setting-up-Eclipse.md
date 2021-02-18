@@ -49,15 +49,15 @@ Create `eclipse-ivysettings.xml` inside the `zm-zcs` directory to hold the Ivy s
       </resolvers>
     </ivysettings>
 
-Clone the zm-mailbox repository:
+Clone the zm-mailbox repository and checkout the branch that you would wish to work for:
 
     git clone git@github.com:Zimbra/zm-mailbox.git      # If you have a GitHub Account
     git clone https://github.com/Zimbra/zm-mailbox.git  # Anonymous clone
-
-Check out the branch you wish to work on (`develop` shown below):
-
-    cd zm-mailbox
     git checkout develop
+
+Compile the zm-mailbox repo using following link:
+
+    https://github.com/Zimbra/zm-mailbox/wiki/How-to-set-up-development-environment-for-zm-mailbox-repository
 
 Note: If you wish to contribute back to the project you will need to fork the repository and submit pull requests from your fork.
 
