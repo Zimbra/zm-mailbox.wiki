@@ -1,4 +1,4 @@
-### Command to run on terminal
+### Install java8 using brew
 
  brew update
 
