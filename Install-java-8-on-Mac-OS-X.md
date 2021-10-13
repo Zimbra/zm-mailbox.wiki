@@ -1,7 +1,7 @@
 # Commands to install java 8:
-**### brew update**
-**### brew tap adoptopenjdk/openjdk**
-**### brew install --cask adoptopenjdk8**
+brew update
+brew tap adoptopenjdk/openjdk
+brew install --cask adoptopenjdk8
 
 
 If there are two or more versions of java installed and wanted to set the default one 
