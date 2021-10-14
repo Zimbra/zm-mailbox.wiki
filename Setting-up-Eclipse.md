@@ -412,7 +412,11 @@ Once cloned locally you can proceed to setup the Eclipse by following the proces
 
 ### If you still find errors in workspace
 
-    Select Project
+    Select Project, right-click properties
+
+    Go to Java Compiler and check compliance level is set to 1.8
+    
+    
 
 
 
