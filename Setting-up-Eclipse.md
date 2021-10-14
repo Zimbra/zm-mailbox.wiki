@@ -410,6 +410,14 @@ Once cloned locally you can proceed to setup the Eclipse by following the proces
 
    ![alt text](./images/EclipseRemoteDebuggerDockerZcsDevMachine.png)
 
+### If you still find errors in workspace
+
+    Select Project
+
+
+
+
+
    
 
    
