@@ -28,7 +28,7 @@ Create `eclipse-ivysettings.xml` inside the `zm-zcs` directory to hold the Ivy s
     <property name="dom4j.version" value="2.1.1"/>
     <property name="com.google.guava.version" value="28.1-jre"/>
     <settings defaultResolver="chain-resolver" />
-      <caches defaultCacheDir="/Users/<username>/.ivy2/cache"/>
+      <caches defaultCacheDir="${user.home}/.ivy2/cache"/>
       <resolvers>
         <chain name="chain-resolver" returnFirst="true">
           <filesystem name="local">
