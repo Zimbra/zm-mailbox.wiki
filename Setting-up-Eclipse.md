@@ -17,18 +17,24 @@ Clone the zm-zcs repository:
 
 Create `eclipse-ivysettings.xml` inside the `zm-zcs` directory to hold the Ivy settings. This file is used by both Eclipse and Intelli-J in the Ivy Plugin to configure where it stores any dependencies downloaded or created during the build process.
 
-*Note*: You will have to update the path to match your directory structure. **Replace *\<username\>* with your username.** If you are not running on Mac OS X update the path prefix accordingly. The path **_MUST_** be absolute.
+*Note*: You may have to update the path to match your directory structure. **Replace `${user.home}` with your home directory if necessary.** If you are not running on Mac OS X update the path prefix accordingly. The path **_MUST_** be absolute.
 
     <?xml version="1.0" encoding="UTF-8"?>
     <ivysettings>
+    <property name="httpclient.version" value="4.5.8"/>
+    <property name="httpclient.httpcore.version" value="4.4.11"/>
+    <property name="httpclient.async.version" value="4.1.4"/>
+    <property name="jetty.version" value="9.4.18.v20190429"/>
+    <property name="dom4j.version" value="2.1.1"/>
+    <property name="com.google.guava.version" value="28.1-jre"/>
     <settings defaultResolver="chain-resolver" />
       <caches defaultCacheDir="/Users/<username>/.ivy2/cache"/>
       <resolvers>
         <chain name="chain-resolver" returnFirst="true">
           <filesystem name="local">
-            <artifact pattern= "/Users/<username>/.zcs-deps/[organisation]/[module]/[module]-[revision].[ext]" />
-            <artifact pattern= "/Users/<username>/.zcs-deps/[organisation]-[revision].[ext]" />
-            <artifact pattern= "/Users/<username>/.zcs-deps/[organisation].[ext]" />
+            <artifact pattern= "${user.home}/.zcs-deps/[organisation]/[module]/[module]-[revision].[ext]" />
+            <artifact pattern= "${user.home}/.zcs-deps/[organisation]-[revision].[ext]" />
+            <artifact pattern= "${user.home}/.zcs-deps/[organisation].[ext]" />
           </filesystem>
           <ibiblio name="maven" m2compatible="true" usepoms="false"/>
           <url name="zimbra">
